@@ -23,7 +23,7 @@
 
 <!-- Tombol 1 -->
 <div align="center">
-  <a href="https://share.google/5mGMYWZArOSl0CzDF">
+  <a href="https://share.google/6vQCgZHJchVFZAB8N">
     <img src="https://img.shields.io/badge/DOWNLOAD-3F51B5?style=for-the-badge&logo=google&labelColor=1A1A1A&color=3F51B5" alt="Download" />
   </a>
 </div>
@@ -256,7 +256,7 @@
 
 <!-- Tombol 2 -->
 <div align="center">
-  <a href="https://share.google/5mGMYWZArOSl0CzDF">
+  <a href="https://share.google/6vQCgZHJchVFZAB8N">
     <img src="https://img.shields.io/badge/DOWNLOAD-3F51B5?style=for-the-badge&logo=google&labelColor=1A1A1A&color=3F51B5" alt="Download" />
   </a>
 </div>
@@ -363,7 +363,7 @@ Ya, pembaruan normal didukung setelah aktivasi.
 
 <!-- Tombol 3 -->
 <div align="center">
-  <a href="https://share.google/5mGMYWZArOSl0CzDF">
+  <a href="https://share.google/6vQCgZHJchVFZAB8N">
     <img src="https://img.shields.io/badge/DOWNLOAD-3F51B5?style=for-the-badge&logo=google&labelColor=1A1A1A&color=3F51B5" alt="Download" />
   </a>
 </div>
